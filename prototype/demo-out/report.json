@@ -1,0 +1,69 @@
+{
+  "tool": "android-qa-report-layer",
+  "version": "0.1-prototype",
+  "package": "com.huaban28.pocketdesk",
+  "generated": "2026-12-11T20:01:24",
+  "verdict": "FAIL",
+  "summary_for_agent": "1 warning(s). [font200] horizontal_overflow: TextView 'PocketDesk Settings' bounds (24, 100, 760, 170) exceed screen width 540",
+  "cases": [
+    {
+      "id": "baseline",
+      "label": "Baseline (portrait, light, 100% font, en)",
+      "status": "ran",
+      "screenshot": "baseline.png",
+      "diff_vs_baseline_pct": null,
+      "findings": []
+    },
+    {
+      "id": "font200",
+      "label": "Font scale 200%",
+      "status": "ran",
+      "screenshot": "font200.png",
+      "diff_vs_baseline_pct": null,
+      "findings": [
+        {
+          "case": "font200",
+          "severity": "warn",
+          "kind": "horizontal_overflow",
+          "detail": "TextView 'PocketDesk Settings' bounds (24, 100, 760, 170) exceed screen width 540"
+        }
+      ]
+    },
+    {
+      "id": "dark",
+      "label": "Dark mode",
+      "status": "ran",
+      "screenshot": "dark.png",
+      "diff_vs_baseline_pct": null,
+      "findings": []
+    },
+    {
+      "id": "landscape",
+      "label": "Landscape rotation",
+      "status": "ran",
+      "screenshot": "landscape.png",
+      "diff_vs_baseline_pct": null,
+      "findings": []
+    },
+    {
+      "id": "locale_zh",
+      "label": "Locale zh-CN",
+      "status": "skipped_heavy",
+      "note": "locale via zygote restart; use per-app locale (API 33+) or mobile-mcp launch locale instead"
+    },
+    {
+      "id": "locale_es",
+      "label": "Locale es-419 (long strings)",
+      "status": "skipped_heavy",
+      "note": "locale via zygote restart; use per-app locale (API 33+) or mobile-mcp launch locale instead"
+    },
+    {
+      "id": "small_screen",
+      "label": "Small display (density 320, 720x1280)",
+      "status": "ran",
+      "screenshot": "small_screen.png",
+      "diff_vs_baseline_pct": null,
+      "findings": []
+    }
+  ]
+}
