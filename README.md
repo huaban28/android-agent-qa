@@ -95,3 +95,8 @@ code path — first real run is the demo-or-park gate.
   sink weeks into driver plumbing.
 - Price anchor unchanged: $49 founding lifetime; free GitHub core = baseline+
   font200 only, paid = full matrix + diff + MCP tool + updates.
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=other&source=github-android-qa) — one welcome email, then only real news. No spam, unsubscribe anytime.
